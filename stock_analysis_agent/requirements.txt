@@ -1,0 +1,5 @@
+langgraph
+langchain
+yfinance
+pandas
+pydantic
